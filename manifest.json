@@ -1,0 +1,10 @@
+{
+  "id": "sort-yaml-tags",
+  "name": "Sort YAML Tags",
+  "version": "1.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Obsidian plugin to alphabetize the 'tags' array in YAML frontmatter.",
+  "author": "Clair High",
+  "authorUrl": "https://clair.bike",
+  "isDesktopOnly": false
+}
